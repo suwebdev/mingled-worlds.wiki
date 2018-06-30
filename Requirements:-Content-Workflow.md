@@ -1,6 +1,4 @@
-**Requirement Set Name:** 
-
-Content Workflow Requirements 
+**Requirement Set Name:** Content Workflow Requirements 
 
 **Description:** 
 
