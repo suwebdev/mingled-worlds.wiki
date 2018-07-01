@@ -1,4 +1,4 @@
-**Requirement Item:** Accessible Support
+**Requirement Set Name:** Accessible Support
 
 **Description:** Website needs to follow complete and accurate accessible support standards to allow navigation to be universal and not ostracize any impaired users.
 
