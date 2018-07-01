@@ -1,12 +1,12 @@
 <p>
 <strong>Requirement Set Name:</strong>
-"Navigation"
+Navigation
 </p>
 <p>
 <strong>Description:</strong>
 </p>
 <p>
-"In order to search properly on this site, we must set up proper navigation."
+In order to search properly on this site, we must set up navigation that has clear labeling and appropriate hierarchy 
 </p>
 <p>
 <strong>Requirements:</strong>
