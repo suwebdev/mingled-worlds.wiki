@@ -11,6 +11,6 @@ A new poem everyday
 Links to poem’s author so that users can find more work by them
 </li>
 <li>
-Get suggestions for other poems based on similar theme, publishing date etc.  
+Get suggestions for other poems based on similar theme, publishing date, etc.  
 </li>
 </ul>
