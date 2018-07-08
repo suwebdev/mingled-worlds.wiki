@@ -1,8 +1,8 @@
-**Story: ** As a user I want to be able to access and update my profile information after its initial creation. 
+Story: As a user I want to be able to access and update my profile information after its initial creation. 
 
-**Estimated Size: **TBD
+Estimated Size: TBD
 
-** Acceptance Criteria: **
+Acceptance Criteria: 
 
 * Able to easily locate profile login area.
 * After logging in, users can see a profile dashboard that allows them to easily update their information. 
