@@ -1,4 +1,4 @@
-<strong>Story:</strong> As a Site Admin I would like to have the ability to remove images that don’t match the criteria for the site
+<strong>Story:</strong> As a Site Admin, I would like to have the ability to remove images that don’t match the criteria for the site
 
 <strong>Size:</strong> Small, 2-4 hours
 
