@@ -1,6 +1,6 @@
 <strong>Story:</strong> As a Site Admin, I would like to track what poems and images are being shared the most 
 
-<strong>Size:</strong> Medium, 4-6 hours 
+<strong>Size:</strong> TBD
 
 <strong>Criteria:</strong>
 <ul>
