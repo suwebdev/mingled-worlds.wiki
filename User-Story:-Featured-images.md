@@ -1,6 +1,6 @@
 <strong>Story:<strong> As a user, I would like to see a featured image on the homepage  
 
-<strong>Size:</strong> Small, 2-3 hours
+<strong>Size:</strong> TBD
 
 <strong>Criteria:</strong>
 <ul>
