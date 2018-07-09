@@ -1,8 +1,7 @@
 **Story:** As a user, I want a clean layout, so that I can read and view content without too much distraction.
 
-**Estimated Size:** size
+**Estimated Size:** TBD
 
 **Acceptance Criteria:**
-* Layout exemplifies visual design principles for text and image display
-* Content is optimized for consumption by assistive technology 
-* 
+* Layout and contrast exemplify visual design principles for text and image display
+* Content is optimized for mobile devices and assistive technology 
