@@ -1,6 +1,7 @@
 <strong>Story:<strong> As a user, I would like to see a featured image on the homepage  
 
-<strong>Size:</strong> TBD
+<strong>Size:</strong> TBD <br>
+Pam: Sm. Admin or developer would change image daily and add description <br>
 
 <strong>Criteria:</strong>
 <ul>
