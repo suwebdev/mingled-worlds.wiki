@@ -3,6 +3,7 @@
 <strong>Size:</strong> TBD 
 <p>Pam: Sm. Admin or developer would change poem daily and add links to poet page</p>
 and suggestions.<br> 
+<p>Carly: M<br> 
  
 <strong>Criteria:</strong>
 <ul>
