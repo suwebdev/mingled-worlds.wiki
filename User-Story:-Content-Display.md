@@ -1,6 +1,6 @@
 **Story:** As a user, I want a clean layout, so that I can read and view content without too much distraction.
 
-**Estimated Size:** TBD
+**Estimated Size:** TBD <br>
 Pam: Md. UI/UX designer will need to enhance and test layout. Developers
 will need to optimize for mobile and assistive technologies. 
 **Acceptance Criteria:**
