@@ -2,6 +2,7 @@
 
 <strong>Size:</strong> TBD 
 <p>Pam: Sm. Admin or developer would change image daily and add description </p>
+<p>Carly: M </p>
 
 <strong>Criteria:</strong>
 <ul>
