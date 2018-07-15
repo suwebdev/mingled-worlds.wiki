@@ -1,6 +1,8 @@
 **Story:** As a user, I want to be able to browse and search for poems and images using facets and attributes (tags, subject, creation date, creator, etc.), so that I can more effectively find content I want to consume.
 
-**Estimated Size:** size
+**Estimated Size:** size <br>
+Pam : Md. All content will need to be organized and properly tagged for
+search criteria (subject, author, artist, etc.) and efficiency. <br>
 
 **Acceptance Criteria:**
 * Content acquisition workflow includes generation of associated metadata for use in display and retrieval
