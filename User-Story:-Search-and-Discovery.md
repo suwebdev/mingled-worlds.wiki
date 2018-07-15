@@ -3,6 +3,7 @@
 **Estimated Size:** size 
 <p>Pam : Md. All content will need to be organized and properly tagged for
 search criteria (subject, author, artist, etc.) and efficiency.</p>
+<p>Carly: M</p>
 
 **Acceptance Criteria:**
 * Content acquisition workflow includes generation of associated metadata for use in display and retrieval
