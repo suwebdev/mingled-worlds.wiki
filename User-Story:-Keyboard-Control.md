@@ -1,6 +1,8 @@
 Story: As a user, I would like to access all areas of the website through keyboard commands
 
-Size: 1-2 hours
+Size: 1-2 hours <br>
+Pam: Sm. Both Mac and Microsoft usually have this feature built in so we would need to
+test this on both to make sure that it works the way we expect. <br>
 
 Criteria:
 
