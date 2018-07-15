@@ -1,7 +1,7 @@
 Story: As a user, I would like to have alternate text on the images
 
-Size: 1 hour <br>
-Pam: Sm. Developer should edit HTML document to add alt tags to images. 
+Size: 1 hour 
+<p>Pam: Sm. Developer should edit HTML document to add alt tags to images. </p>
 
 Criteria:
 
