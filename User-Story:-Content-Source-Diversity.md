@@ -5,7 +5,7 @@ TBD
 <p>Pam: Md. A filing system and organizational structure within the site would
 need to be set up so content can be viewed by category (location, genre, period, etc.)
 and can easily be added to. </p>
-<p>Carly: Md.</P.
+<p>Carly: Md.</p>
 
 **Acceptance Criteria:**
 * There is a content acquisition strategy in place
