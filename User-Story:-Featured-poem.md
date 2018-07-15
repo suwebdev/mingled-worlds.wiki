@@ -1,7 +1,7 @@
 <strong>Story:</strong> As a user, I would like to see a featured poem on the homepage 
 
-<strong>Size:</strong> TBD <br>
-Pam: Sm. Admin or developer would change poem daily and add links to poet page
+<strong>Size:</strong> TBD 
+<p>Pam: Sm. Admin or developer would change poem daily and add links to poet page</p>
 and suggestions.<br> 
  
 <strong>Criteria:</strong>
