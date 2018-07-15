@@ -3,6 +3,7 @@ Story: As a user, I would like to access all areas of the website through keyboa
 Size: 1-2 hours 
 <p>Pam: Sm. Both Mac and Microsoft usually have this feature built in so we would need to
 test this on both to make sure that it works the way we expect.</p>
+<p>Carly: Sm.</p>
 
 Criteria:
 
