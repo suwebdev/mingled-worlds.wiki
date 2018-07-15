@@ -1,6 +1,7 @@
 **Story:** As a Site Admin I want to collection data about my site using Google Analytics. 
 
-**Size: TBD**
+**Size: TBD** <br>
+<p>Pam: Sm. Setting up Google Analytics would take minimal effort.</p>
 
 **Acceptance Criteria:**
 
