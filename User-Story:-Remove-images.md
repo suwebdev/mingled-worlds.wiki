@@ -1,6 +1,8 @@
 <strong>Story:</strong> As a Site Admin, I would like to have the ability to remove images that don’t match the criteria for the site
 
-<strong>Size:</strong> TBD
+<strong>Size:</strong> TBD <br>
+Pam Sm. Have a cross-check system in place for images that we can post. Send
+updates to admin for review. <br>
 
 <strong>Criteria:</strong>
 <ul>
