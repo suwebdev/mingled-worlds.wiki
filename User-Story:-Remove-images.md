@@ -3,6 +3,7 @@
 <strong>Size:</strong> TBD 
 <p>Pam Sm. Have a cross-check system in place for images that we can post. Send
 updates to admin for review.</p>
+<p>Carly: Sm</p>
 
 <strong>Criteria:</strong>
 <ul>
