@@ -2,6 +2,7 @@
 
 **Size: TBD** <br>
 <p>Pam: Sm. Setting up Google Analytics would take minimal effort.</p>
+<p>Carly: M</p>
 
 **Acceptance Criteria:**
 
