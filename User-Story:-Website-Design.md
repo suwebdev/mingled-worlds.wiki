@@ -6,6 +6,7 @@ color scheme is proper and appealing, and make sure any animations are properly
 uploaded and have different conversions to ensure that quality is upheld. UX/UI will
 need to run testing to make sure that site is visually appealing and easy to navigate and
 to ensure functionality across the board. </p>
+<p>Carly: Lg</p>
 
 Criteria:
 
