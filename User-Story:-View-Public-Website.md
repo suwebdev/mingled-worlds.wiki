@@ -4,5 +4,7 @@
 
 **Acceptance Criteria:**
 
+* Identify and obtain hosting from provider
+* Purchase a domain and set up DNS routing
 * User can navigate to a publicly available URL to view the site homepage.
 * When the user clicks around the site, they are taken to the expected locations without error.
