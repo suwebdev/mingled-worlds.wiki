@@ -12,4 +12,5 @@
 | Suggest Content | Kelly | S  | M | S | S |
 | Tracking popular poems and images | Pam | S  | M | L | L |
 | Website Design | Darya | L | XL | XL | XL |
+| View Public Site |  Size: S  |
 
