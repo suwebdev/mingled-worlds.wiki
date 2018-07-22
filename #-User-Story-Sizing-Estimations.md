@@ -2,7 +2,7 @@
 | ----- | ----- | ----- | ----- | ----- | ----- |
 | Alt Tags | Darya | S  | S | S | S |
 | Content Display | Kelly | M | M | M | M |
-| Content Source Diversity | Kelly | M | S | S | M |
+| Content Sourcing | Kelly | M | S | S | M |
 | Featured images | Pam | M | S | S | S |
 | Featured poem | Pam | M | M | S | S |
 | Keyboard Control | Darya | S  | M | S | S |
