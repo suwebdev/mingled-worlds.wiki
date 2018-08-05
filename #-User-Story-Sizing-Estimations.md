@@ -11,11 +11,11 @@
 | Site Analytics | Carly | M | S | M | S | M |
 | Suggest Content | Kelly | S  | M | S | S | M |
 | Tracking popular poems and images | Pam | S  | M | L | L | M |
-| Website Design | Darya | L | XL | XL | XL | L |
-| Data Cache |
-| Image Galleries |
-| SEO |
-| Separate Poem (Genre) |
+| Website Design | Darya | L | XL | XL | XL | L | 
+| Data Cache | Carlos | | | | | M |
+| Image Galleries | Carlos | | | | | M |
+| SEO | Carlos | | | | | L |
+| Separate Poem (Genre) | Carlos | | | | | S |
 | View Public Site |  Size: S  |
 
 
