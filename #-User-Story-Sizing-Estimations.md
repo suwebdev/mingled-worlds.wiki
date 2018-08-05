@@ -1,4 +1,4 @@
-| User Story | Owner | Carly | Darya | Kelly | Pam |Carlos
+| User Story | Owner | Carly | Darya | Kelly | Pam | Carlos
 | ----- | ----- | ----- | ----- | ----- | ----- |
 | Alt Tags | Darya | S  | S | S | S | S
 | Content Display | Kelly | M | M | M | M | M
@@ -12,10 +12,10 @@
 | Suggest Content | Kelly | S  | M | S | S |
 | Tracking popular poems and images | Pam | S  | M | L | L | M
 | Website Design | Darya | L | XL | XL | XL | L
-| Data Cache | | | | | | M
-| Image Galleries | | | | | | S
-| SEO | | | | | M
-| Separate Poem (Genre) | | | | | | M
+| Data Cache 
+| Image Galleries 
+| SEO 
+| Separate Poem (Genre) 
 | View Public Site |  Size: S  |
 
 
