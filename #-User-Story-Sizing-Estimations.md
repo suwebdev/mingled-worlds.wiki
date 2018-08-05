@@ -1,5 +1,5 @@
 | User Story | Owner | Carly | Darya | Kelly | Pam | Carlos
-| ----- | ----- | ----- | ----- | ----- | ----- |
+| ----- | ----- | ----- | ----- | ----- | ----- | ----- |
 | Alt Tags | Darya | S  | S | S | S | S
 | Content Display | Kelly | M | M | M | M | M |
 | Content Sourcing | Kelly | M | S | S | M | M |
